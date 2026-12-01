@@ -3,3 +3,5 @@
 .vercel/
 Screenshot*.png
 node_modules/
+.vercel
+.env*
