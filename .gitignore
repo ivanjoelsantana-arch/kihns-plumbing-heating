@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+.vercel/
+Screenshot*.png
+node_modules/

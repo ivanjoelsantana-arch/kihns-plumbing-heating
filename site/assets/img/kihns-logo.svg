@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 140" width="560" height="140">
+<defs>
+  <g id="kw-pipes"><path d="M12 10V110"/><path d="M12 60H30"/><path d="M30 60L60 14"/><path d="M30 60L61 108"/><path d="M82 10V110"/><path d="M104 10V110"/><path d="M144 10V110"/><path d="M104 60H144"/><path d="M166 110V34A14 14 0 0 1 194 34V86A14 14 0 0 0 222 86V10"/><path d="M294 20H268A16 16 0 0 0 252 36V44A16 16 0 0 0 268 60H276A16 16 0 0 1 292 76V84A16 16 0 0 1 276 100H248"/></g>
+  <g id="kw-rings"><path d="M12 10L12 17"/><path d="M12 103L12 110"/><path d="M12 50L12 70"/><path d="M56.18 19.86L60 14"/><path d="M57.2 102.12L61 108"/><path d="M47.98 32.43L49.89 29.5"/><path d="M49.06 89.52L50.96 92.46"/><path d="M82 10L82 17"/><path d="M82 103L82 110"/><path d="M82 58L82 62"/><path d="M104 10L104 17"/><path d="M104 103L104 110"/><path d="M144 10L144 17"/><path d="M144 103L144 110"/><path d="M104 50L104 70"/><path d="M144 50L144 70"/><path d="M166 103L166 110"/><path d="M222 10L222 17"/><path d="M166 36L166 40"/><path d="M194 36L194 40"/><path d="M194 80L194 84"/><path d="M222 80L222 84"/><path d="M294 20L287 20"/><path d="M248 100L255 100"/><path d="M270 60L274 60"/></g>
+  <mask id="kw-mask-p" maskUnits="userSpaceOnUse" x="-10" y="-10" width="320" height="140"><use href="#kw-pipes" fill="none" stroke="white" stroke-width="15" stroke-linejoin="round"/></mask>
+  <mask id="kw-mask-r" maskUnits="userSpaceOnUse" x="-10" y="-10" width="320" height="140"><use href="#kw-rings" fill="none" stroke="white" stroke-width="19"/></mask>
+  <filter id="kw-soft" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <linearGradient id="kw-drop" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="oklch(0.9 0.07 225)"/><stop offset="0.55" stop-color="oklch(0.72 0.13 235)"/><stop offset="1" stop-color="oklch(0.52 0.15 250)"/></linearGradient>
+  <radialGradient id="ke-sun" cx="0.36" cy="0.3" r="0.8"><stop offset="0" stop-color="oklch(0.97 0.045 85)"/><stop offset="0.32" stop-color="oklch(0.9 0.11 78)"/><stop offset="0.7" stop-color="oklch(0.77 0.17 58)"/><stop offset="1" stop-color="oklch(0.66 0.19 42)"/></radialGradient>
+  <linearGradient id="ke-f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(0.84 0.13 75)"/><stop offset="1" stop-color="oklch(0.72 0.17 55)"/></linearGradient>
+  <linearGradient id="ke-f2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(0.72 0.18 48)"/><stop offset="1" stop-color="oklch(0.6 0.2 35)"/></linearGradient>
+  <linearGradient id="ke-f3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(0.6 0.21 30)"/><stop offset="1" stop-color="oklch(0.5 0.19 25)"/></linearGradient>
+
+  <symbol id="kihns-word" viewBox="-4 -2 306 122">
+    <g fill="none" stroke-linejoin="round">
+      <use href="#kw-pipes" stroke="oklch(0.14 0.02 25)" stroke-width="22" opacity=".55" filter="url(#kw-soft)"/>
+      <use href="#kw-rings" stroke="oklch(0.14 0.02 25)" stroke-width="26" opacity=".45" filter="url(#kw-soft)"/>
+      <use href="#kw-pipes" stroke="oklch(0.3 0.008 250)" stroke-width="16.6"/>
+      <use href="#kw-pipes" stroke="oklch(0.67 0.01 250)" stroke-width="15"/>
+      <g mask="url(#kw-mask-p)">
+        <use href="#kw-pipes" stroke="oklch(0.44 0.012 250)" stroke-width="9" transform="translate(3.6 3.6)"/>
+        <use href="#kw-pipes" stroke="oklch(0.88 0.006 250)" stroke-width="6.3" transform="translate(-2.6 -2.6)"/>
+        <use href="#kw-pipes" stroke="oklch(0.985 0.003 250)" stroke-width="1.9500000000000002" transform="translate(-3.7 -3.7)"/>
+      </g>
+      <use href="#kw-rings" stroke="oklch(0.3 0.008 250)" stroke-width="20.6"/>
+      <use href="#kw-rings" stroke="oklch(0.74 0.01 250)" stroke-width="19"/>
+      <g mask="url(#kw-mask-r)">
+        <use href="#kw-rings" stroke="oklch(0.44 0.012 250)" stroke-width="10.450000000000001" transform="translate(4.2 4.2)"/>
+        <use href="#kw-rings" stroke="oklch(0.88 0.006 250)" stroke-width="7.6000000000000005" transform="translate(-3 -3)"/>
+        <use href="#kw-rings" stroke="oklch(0.985 0.003 250)" stroke-width="2.28" transform="translate(-4.4 -4.4)"/>
+      </g>
+    </g>
+    <path d="M238 1C238 1 226.5 15.5 226.5 23.5A11.5 11.5 0 0 0 249.5 23.5C249.5 15.5 238 1 238 1Z" fill="url(#kw-drop)" stroke="oklch(0.32 0.06 250)" stroke-width="1.2"/>
+    <path d="M233.5 21.5C233.5 17 236 12.5 238 9.5" fill="none" stroke="oklch(0.97 0.02 220)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+    <path d="M248.5 30.5l2.2-4.2 1 4.6 4.2-1.2-3.4 3.2 3 2.8-4.3-.6-.9 4.4-1.6-4.2-4 1.6z" fill="oklch(0.95 0.09 90)" opacity=".9"/>
+  </symbol>
+
+  <symbol id="kihns-emblem" viewBox="-70 -70 140 140">
+    <g class="kf"><path class="kf1" d="M-19.95 -57.39A63 63 0 1 0 38.03 51.65A63 63 0 0 1 -19.95 -57.39Z" fill="url(#ke-f1)"/><path class="kf2" d="M-39.86 -47.36A63 63 0 1 0 47.01 42.59A63 63 0 0 1 -39.86 -47.36Z" fill="url(#ke-f2)"/><path class="kf3" d="M-55.77 -29.84A63 63 0 1 0 55.29 29.21A63 63 0 0 1 -55.77 -29.84Z" fill="url(#ke-f3)"/></g>
+    <circle class="ksun" cx="7" cy="-5" r="51" fill="url(#ke-sun)"/>
+  </symbol>
+
+  <symbol id="kihns-lockup" viewBox="0 0 330 140">
+    <use href="#kihns-emblem" x="0" y="4" width="132" height="132"/>
+    <use href="#kihns-word" x="30" y="14" width="296" height="118"/>
+  </symbol>
+</defs>
+<use href="#kihns-lockup" x="0" y="0" width="330" height="140"/><text x="340" y="66" font-family="Archivo Narrow, Arial Narrow, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="1" fill="oklch(0.95 0.01 75)">PLUMBING</text><text x="340" y="106" font-family="Archivo Narrow, Arial Narrow, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="1" fill="oklch(0.95 0.01 75)">&amp; HEATING</text></svg>
