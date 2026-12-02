@@ -174,7 +174,7 @@ button, input, textarea { font: inherit; color: inherit; }
   inset: 0;
   overflow: hidden;
   background: oklch(0.15 0.025 250);
-  transition: transform 1.15s var(--ease-io);
+  transition: transform .85s var(--ease-io);
   will-change: transform;
 }
 /* garage-door slats, faint until it starts to lift */
@@ -208,16 +208,16 @@ button, input, textarea { font: inherit; color: inherit; }
 
 .ld-stage { position: absolute; inset: 0; display: grid; place-items: center; }
 .ld-a, .ld-b { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.ld-a { transition: opacity .6s var(--ease), transform .8s var(--ease); }
+.ld-a { transition: opacity .4s var(--ease), transform .5s var(--ease); }
 .loader.is-done .ld-a { opacity: 0; transform: translateY(-28px); }
 
 .ld-emblem { width: 76px; height: 76px; margin-bottom: 18px; overflow: visible; }
-.ld-emblem .ksun { transform-box: fill-box; transform-origin: center; transform: scale(.55); opacity: .25; filter: saturate(0); transition: transform 1.4s var(--ease), opacity 1s var(--ease), filter 1.2s var(--ease); }
-.ld-emblem .kf path { transform-origin: 0 0; opacity: 0; transform: rotate(-80deg) scale(.85); transition: transform 1.3s var(--ease), opacity .8s var(--ease); }
+.ld-emblem .ksun { transform-box: fill-box; transform-origin: center; transform: scale(.55); opacity: .25; filter: saturate(0); transition: transform .8s var(--ease), opacity .6s var(--ease), filter .7s var(--ease); }
+.ld-emblem .kf path { transform-origin: 0 0; opacity: 0; transform: rotate(-80deg) scale(.85); transition: transform .8s var(--ease), opacity .5s var(--ease); }
 .loader.is-lit .ld-emblem .ksun { transform: scale(1); opacity: 1; filter: none; }
 .loader.is-lit .ld-emblem .kf path { opacity: 1; transform: none; }
-.loader.is-lit .ld-emblem .kf .kf2 { transition-delay: .12s; }
-.loader.is-lit .ld-emblem .kf .kf3 { transition-delay: .24s; }
+.loader.is-lit .ld-emblem .kf .kf2 { transition-delay: .07s; }
+.loader.is-lit .ld-emblem .kf .kf3 { transition-delay: .14s; }
 .loader.is-lit .ld-emblem { filter: drop-shadow(0 0 22px oklch(0.75 0.17 55 / .45)); transition: filter 1.4s var(--ease); }
 
 .ld-temp {
@@ -268,7 +268,7 @@ button, input, textarea { font: inherit; color: inherit; }
   height: auto;
   aspect-ratio: 330 / 140;
   clip-path: inset(0 100% 0 0);
-  transition: clip-path 1s var(--ease-io) .1s;
+  transition: clip-path .6s var(--ease-io) .05s;
 }
 .loader.is-done .ld-lockup { clip-path: inset(-10% -4% -10% 0); }
 .ld-tag {
@@ -281,7 +281,7 @@ button, input, textarea { font: inherit; color: inherit; }
   color: var(--ink);
   opacity: 0;
   transform: translateY(10px);
-  transition: opacity .7s var(--ease) .55s, transform .9s var(--ease) .55s;
+  transition: opacity .5s var(--ease) .3s, transform .6s var(--ease) .3s;
 }
 .ld-tag span { color: var(--red-hi); }
 .loader.is-done .ld-tag { opacity: 1; transform: none; }

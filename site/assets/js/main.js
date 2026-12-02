@@ -17,8 +17,8 @@
     let seen = false;
     try { seen = sessionStorage.getItem('kihns-seen') === '1'; sessionStorage.setItem('kihns-seen', '1'); } catch (e) { /* storage blocked */ }
 
-    const MIN = reduce ? 250 : seen ? 1000 : 2300;
-    const HOLD = reduce ? 150 : seen ? 600 : 1050;
+    const MIN = reduce ? 250 : seen ? 650 : 1400;
+    const HOLD = reduce ? 150 : seen ? 350 : 650;
     const num = $('#ld-num'), status = $('#ld-status');
     const t0 = performance.now();
     let loaded = document.readyState === 'complete', skip = false, lastTemp = null, lastMsg = '';
@@ -58,7 +58,7 @@
         loader.classList.add('is-lift');
         root.classList.remove('is-loading');
         root.classList.add('is-ready');
-        setTimeout(() => loader.classList.add('is-gone'), reduce ? 50 : 1200);
+        setTimeout(() => loader.classList.add('is-gone'), reduce ? 50 : 900);
       }, HOLD);
     }
 
